@@ -46,6 +46,7 @@ function loadGalleryImages() {
         'Assets/gallery/Beatrix and the Night Monkeys_Acrylic on wood panel  24 x 24_April 2026.png',
         'Assets/gallery/Buffalo Girls_Acrylic on canvas  20 x 12_January 2023.png',
         'Assets/gallery/Carter_Acrylic on canvas  40 x 30_July 2022(1).png',
+        'Assets/gallery/Clovis_Acrylic on wood panel  24 x 30_August 2026.png',
         'Assets/gallery/Congo_Acrylic on wood panel  24 x 30_September 2022.png',
         'Assets/gallery/Costa Rica_Acrylic on wood panel  24 x 30_March 2023.png',
         'Assets/gallery/Coyote, Moon Child, Bobcat Woman, and Raven_Acrylic on canvas  48 X 36_March 2020.png',
