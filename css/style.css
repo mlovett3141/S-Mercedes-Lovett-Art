@@ -206,31 +206,19 @@ a:hover {
 .news-section h1::after,
 .contact-section h1::after {
     content: '';
-    width: 100px;
-    height: 3px;
+    width: 220px;
+    height: 22px;
     display: block;
     margin: 1.1rem auto 0;
-    background: linear-gradient(90deg, rgba(204, 157, 52, 0.95), rgba(255, 255, 255, 0.7), rgba(204, 157, 52, 0.95));
-    border-radius: 99px;
+    background: url('../Assets/Other/DividerLine_Dot.png') center / contain no-repeat;
 }
 
 .gallery h2::before,
 .about-section h1::before,
 .news-section h1::before,
 .contact-section h1::before {
-    content: '\2605';
-    position: absolute;
-    left: 50%;
-    bottom: -0.9rem;
-    transform: translateX(-50%);
-    color: rgba(204, 157, 52, 0.95);
-    background: rgba(248, 241, 227, 0.85);
-    padding: 0 0.55rem;
-    font-size: 1rem;
-    line-height: 1;
-    letter-spacing: 0.1em;
-    border-radius: 999px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.10);
+    display: none;
+    content: none;
 }
 .gallery-grid {
     display: grid;
@@ -290,7 +278,7 @@ a:hover {
     display: block;
     font-size: 0.96rem;
     margin-bottom: 0.25rem;
-    color: var(--gold-soft);
+    color: #cc9d34;
 }
 
 .gallery-label br {
